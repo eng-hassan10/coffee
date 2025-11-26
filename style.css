@@ -1,0 +1,444 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    width: 100%;
+    height: 70px;
+    z-index: 1;
+    position: absolute;
+}
+header .logo a{
+    font-size: 24px;
+    padding: 15px 30px;
+    color: white;
+    position: fixed;
+}
+.list{
+    display: flex;
+}
+header i{
+    color: #fff;
+    font-size: 2rem;
+    display: none;
+   
+}
+.logo  span {
+    color: orange;
+}
+header nav ul{
+    display: flex;
+}
+header nav ul li a{
+    font-size: 18px;
+    margin: 5px 10px;
+padding: 10px;
+color: white;
+
+}
+header nav ul li a:hover{
+    border-bottom: 1px solid black;
+}
+/* contact */
+.contaner{
+    display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+min-height: 100vh;
+width: 100%;
+color: white;
+background-image:url(image/background\ coffee.jpg);
+background-repeat: none;
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+
+}
+.contaner h2{
+    font-size: 32px;
+    padding: 5px;
+}
+.contaner p{
+    font-size: 22px;
+}
+/* menu */
+.menu{
+    background-color: #33333333;
+    width: 100%;
+}
+.menu-header{
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+.menu-header h3{
+    color: black;
+    padding: 10px 30px;
+    font-size: 2rem;
+    
+}
+.menu-header h4{
+    color:black;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+  
+
+}
+.menu-contact{
+ display: flex; 
+ align-items: center;
+ justify-content: space-evenly;
+ padding: 50px 0px;
+ flex-wrap: wrap;
+ background-color: #404040;
+   
+    
+}
+.menu.menu-contact,.hot-coffees,.cold-coffees,
+.frappucino-coffees{
+    width: 250px;
+}
+.image{
+    border-radius: 60%;
+    
+}
+.hote-coffees-body,.cold-coffees-body,.frappucino-coffees-body{
+    align-items: center;
+    margin-top:10px;
+}
+.hote-coffees-body h2,.cold-coffees-body h2,.frappucino-coffees-body h2{
+color: orange;
+}
+.hote-coffees-body p,.cold-coffees-body p,.frappucino-coffees-body p{
+    color: white;
+}
+
+
+/* shop */
+.shop{
+    background-color: #333333;
+    width: 100%;
+}
+.shop-header{
+    display: flex;
+    
+    padding: 10px;
+    align-items: center;
+    justify-content: space-between;
+     
+}
+.shop-header h3{
+    color: orange;
+    padding: 10px 20px;
+
+}
+.shop-header h4{
+    color: orange;
+    padding: 8px 15px;
+}
+.shop-box{
+
+display: flex;
+align-items: center;
+justify-content: space-evenly;
+background-color: #404040;
+padding: 50px 0;
+flex-wrap:  wrap;
+}
+.shop-box .cards {
+ width: 280px;
+ margin: 20px;
+}
+.shop-box .card-image{
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+.card-image2{
+     width: 100%;
+    height:200px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.shop-box .card-image img:hover{
+    transform: scale(1.1);
+    transition: transform .4s ease-in-out;
+}
+.shop-box .card-body{
+    padding: 20px;
+    color:white;
+    border: 3px solid #383838;
+}
+ .shop-box .card-body h3{
+    padding: 10px 0;
+
+}
+.shop-box .card-body i{
+    color: yellow;
+    font-size: 10px;
+    position: relative;
+    bottom: 5px ;
+}
+.shop-box .card-body .cash{
+font-size: 22px;
+margin-left: 80px;
+}
+/* contact */
+.contact{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    border-top: 3px solid #333333;
+    align-items: center;
+    text-align: center;
+}
+.contact.contact-box{
+    flex: 1;
+}
+
+.contact-body{
+    height: 100%;
+
+}
+.cntact-image{
+height: 100%;
+}
+.contact img{
+    margin-left: 1rem;
+    width: 300px;
+    height: 100%;
+    border-radius: 10px;
+}
+.cntact-image img{
+    opacity: 10;
+}
+.contact-body{
+    background-color: #404040;
+    border-left: 3px solid #333333;
+    
+   
+   
+}
+.contact{
+    background-color: #404040;
+    width: 100%;
+}
+.contact-body form{
+padding: 50px 0;
+box-sizing: border-box;
+}
+.contact-body h2{
+    color: orange;
+}
+form .form-contact{
+    margin: 30px 0px;
+    position: relative;
+    border-radius: 20px;
+}
+.form-contact input{
+    width: 100%;
+    height: 40px;
+    padding: 0 5px;
+    font-size: 20px;
+    border: none;
+
+   
+    
+}
+input{
+    border-radius: 6px;
+}
+label{
+    font-size: 1.4rem;
+    
+}
+button{
+    margin-top: 10px;
+    background-color: #1f1f;
+    padding: 6px 30px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 10px;
+}
+button:hover{
+    transform: scale(1.1);
+    transition: transform .3s ease-in-out;
+}
+
+form .form-contact label{
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    color: gray;
+
+    transform: translateY(-59%);
+    transition: .5s;
+}
+form.form-contact span::before{
+    
+    position: absolute;
+    top: 40px;
+    left: o;
+    width: 0;
+    height: 2px;
+    background-color: orange;
+    transform: .4s;
+}
+form .form-contact input:focus~label,
+form .form-contact input :valid~label{
+    top: -5px;
+    color: orange;
+}
+form .form-contact input :focus~span::before,
+form .form-contact input :valid~span::before{
+    width: 100%;
+}
+/* footer */
+.footer{
+    background-color: #404040;
+    border-top: 2px solid #333333;
+}
+.footer-box{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px;
+}
+
+  .footer  i{
+    color: white;
+ padding: 20px;
+    margin: 6px;
+    border-radius: 0%;
+    font-size: 2rem;
+}
+.copyright{
+    color: #ffff;
+}
+.brand{
+  color: #ffff;
+  caption-side: top;  
+
+}
+.brand span{
+color: #1f1f;
+}
+
+/* @media */
+@media(max-width: 480px){
+    /* header */
+
+.list{
+    display: none;
+}
+   
+.contaner{
+    display: flex;
+    flex-direction: column;
+}
+.contaner h2{
+font-size: 2rem;
+
+}
+.contaner p{
+    font-size: 1rem;
+width: 200px;
+    align-items: center;
+    z-index: 2;
+}
+ /* menu */
+.menu-header{
+    display: flex;
+    flex-direction: column;
+
+}
+.menu-contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+
+}
+.image{
+    width: 300px;
+    height: 280px;
+    margin-top: 10px;
+    align-items: center;
+   
+
+}
+.hote-coffees-body h2,.cold-coffees-body h2,.frappucino-coffees-body h2{
+color: orange;
+text-align: center;
+margin:1rem;
+font-size: 2rem;
+
+}
+.hote-coffees-body p,.cold-coffees-body p,.frappucino-coffees-body p{
+    color: white;
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 1rem 0rem;
+    
+
+}
+.menu.menu-contact,.hot-coffees,.cold-coffees,
+.frappucino-coffees{
+   align-items: center;
+   margin-right: 3rem;
+   
+}
+/* shop */
+
+.shop-bo{
+    display: flex;
+    flex-direction: column;
+}
+/* .contact  */
+
+.contact img{
+    margin-left: 0rem;
+    width: 350px;
+    height: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+
+}
+
+
+.contact{
+    display: flex;
+    flex-direction: column;
+}
+
+
+form{
+    margin: 2rem;
+}
+/* footer */
+
+.footer-box{
+    display: flex;
+    flex-direction: column;
+}
+.social-media{
+   margin: 0.2rem 0rem;
+}
+.copyright{
+    margin: 0.5rem 0rem;
+}
+
+
+}
